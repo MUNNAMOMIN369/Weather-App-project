@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #2980b9, #6dd5fa);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    width: 600px;
+    height: 500px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px;
+    border: none;
+    background: #0096ed;
+    cursor: pointer;
+    border-radius: 0 10px 10px 0;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #f1f1f1;
+}
+
+.weather-info {
+    background: rgba(255, 255, 255, 0.9);
+    /* make it more opaque for contrast */
+    padding: 20px;
+    border-radius: 15px;
+    color: #000;
+    /* black text */
+    display: none;
+}
+
+.weather-info h2,
+.weather-info p {
+    color: #000;
+    /* ensure headings and paragraphs are black */
+}
+
+.suggestion-box {
+    position: absolute;
+    background: #fff;
+    /* fixed background */
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 0 0 10px 10px;
+    z-index: 10;
+}
+
+.suggestion-box div {
+    padding: 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+.suggestion-box div:hover {
+    background-color: #f0f0f0;
+}
